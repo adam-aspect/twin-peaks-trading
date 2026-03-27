@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Twin Peaks Trading — Vintage Finds from Mount Shasta</title>
+  <link rel="icon" type="image/png" href="logo.png">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: #1a2e1a;
+      color: #f0ece4;
+      line-height: 1.6;
+    }
+
+    /* Hero */
+    .hero {
+      text-align: center;
+      padding: 60px 20px 40px;
+      background: linear-gradient(180deg, #0d1f0d 0%, #1a2e1a 60%, #243524 100%);
+    }
+
+    .hero img {
+      max-width: 380px;
+      width: 90%;
+      height: auto;
+      margin-bottom: 24px;
+      filter: drop-shadow(0 4px 20px rgba(0,0,0,0.4));
+    }
+
+    .tagline {
+      font-size: 1.25rem;
+      color: #c8bfa8;
+      font-style: italic;
+      margin-bottom: 36px;
+      letter-spacing: 0.02em;
+    }
+
+    .cta-button {
+      display: inline-block;
+      background: #d4712a;
+      color: #fff;
+      text-decoration: none;
+      padding: 16px 40px;
+      border-radius: 6px;
+      font-size: 1.15rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      transition: background 0.2s, transform 0.15s;
+      box-shadow: 0 4px 16px rgba(212, 113, 42, 0.3);
+    }
+
+    .cta-button:hover {
+      background: #e07f35;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 24px rgba(212, 113, 42, 0.4);
+    }
+
+    /* Divider */
+    .divider {
+      width: 80px;
+      height: 3px;
+      background: #d4712a;
+      margin: 0 auto;
+    }
+
+    /* About */
+    .about {
+      max-width: 700px;
+      margin: 0 auto;
+      padding: 60px 24px;
+      text-align: center;
+    }
+
+    .about h2 {
+      font-size: 1.6rem;
+      color: #e8dcc8;
+      margin-bottom: 20px;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+    }
+
+    .about p {
+      font-size: 1.05rem;
+      color: #b8b0a0;
+      line-height: 1.8;
+    }
+
+    /* What We Sell */
+    .categories {
+      background: #243524;
+      padding: 50px 24px;
+    }
+
+    .categories-inner {
+      max-width: 800px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .categories h2 {
+      font-size: 1.6rem;
+      color: #e8dcc8;
+      margin-bottom: 32px;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+    }
+
+    .category-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 16px;
+    }
+
+    .category-tag {
+      background: #1a2e1a;
+      border: 1px solid #3a5a3a;
+      padding: 10px 22px;
+      border-radius: 30px;
+      font-size: 0.95rem;
+      color: #c8bfa8;
+      letter-spacing: 0.02em;
+    }
+
+    /* Contact */
+    .contact {
+      max-width: 700px;
+      margin: 0 auto;
+      padding: 60px 24px;
+      text-align: center;
+    }
+
+    .contact h2 {
+      font-size: 1.6rem;
+      color: #e8dcc8;
+      margin-bottom: 16px;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+    }
+
+    .contact p {
+      color: #b8b0a0;
+      font-size: 1.05rem;
+      margin-bottom: 8px;
+    }
+
+    .contact a {
+      color: #d4712a;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .contact a:hover {
+      text-decoration: underline;
+    }
+
+    /* Footer */
+    footer {
+      background: #0d1f0d;
+      text-align: center;
+      padding: 28px 20px;
+      color: #5a6a5a;
+      font-size: 0.85rem;
+      border-top: 1px solid #2a3a2a;
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      .hero { padding: 40px 16px 30px; }
+      .hero img { max-width: 280px; }
+      .tagline { font-size: 1.05rem; }
+      .cta-button { padding: 14px 32px; font-size: 1rem; }
+      .about, .contact { padding: 40px 20px; }
+      .categories { padding: 40px 20px; }
+    }
+  </style>
+</head>
+<body>
+
+  <section class="hero">
+    <img src="logo.png" alt="Twin Peaks Trading">
+    <p class="tagline">Vintage finds &amp; unique treasures from Mount Shasta</p>
+    <a href="https://www.ebay.com/usr/twin-peaks-trading" class="cta-button" target="_blank" rel="noopener">Shop Our eBay Store</a>
+  </section>
+
+  <div class="divider"></div>
+
+  <section class="about">
+    <h2>About Us</h2>
+    <p>We're a small shop based in the shadow of Mount Shasta, California. We specialize in vintage collectibles, O-gauge model trains, electronics, and one-of-a-kind finds. Every item is carefully inspected, honestly described, and packed with care.</p>
+  </section>
+
+  <section class="categories">
+    <div class="categories-inner">
+      <h2>What We Sell</h2>
+      <div class="category-grid">
+        <span class="category-tag">O-Gauge Model Trains</span>
+        <span class="category-tag">Vintage Collectibles</span>
+        <span class="category-tag">Electronics</span>
+        <span class="category-tag">Vintage Mugs &amp; Kitchenware</span>
+        <span class="category-tag">Unique Finds</span>
+        <span class="category-tag">Estate Sale Treasures</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact">
+    <h2>Get in Touch</h2>
+    <p>Questions about an item or need help with an order?</p>
+    <p><a href="mailto:support@twin-peaks-trading.com">support@twin-peaks-trading.com</a></p>
+  </section>
+
+  <footer>
+    &copy; 2026 Twin Peaks Trading &middot; Mount Shasta, California
+  </footer>
+
+</body>
+</html>
